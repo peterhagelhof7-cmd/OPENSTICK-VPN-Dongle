@@ -1,5 +1,10 @@
 # Änderungen
 
+## v0.3.3
+
+- Gebaut mit Go 1.27.5: schließt sechs bekannte Lücken der Standardbibliothek, vor allem Überlastung durch
+  präparierte Anfragen (GO-2026-7037, -7038, -7039, -7049, -7051, -7052). Keine Funktionsänderungen
+
 ## v0.3.2
 
 - **Uplink „nur WLAN“ trennt LTE:** Nach dem Umschalten von „LTE“ auf „WLAN“ lief eine bestehende
